@@ -1,0 +1,609 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="c6071c0b-95f8-45dd-86de-bfabf605f740" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/jpa-buddy.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/uiDesigner.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BookMyShow/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BookMyShow/src/main/java/org/BookMyShow/BookMyShowApp.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BookMyShow/src/main/java/org/BookMyShow/Controller/BookingController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BookMyShow/src/main/java/org/BookMyShow/Controller/TheatreController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BookMyShow/src/main/java/org/BookMyShow/Entity/Booking.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BookMyShow/src/main/java/org/BookMyShow/Entity/Location.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BookMyShow/src/main/java/org/BookMyShow/Entity/Movie.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BookMyShow/src/main/java/org/BookMyShow/Entity/Screen.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BookMyShow/src/main/java/org/BookMyShow/Entity/Seat.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BookMyShow/src/main/java/org/BookMyShow/Entity/Show.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BookMyShow/src/main/java/org/BookMyShow/Entity/Theatre.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BookMyShow/src/main/java/org/BookMyShow/Entity/User.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BookMyShow/src/main/java/org/BookMyShow/Payment/ShowPayment.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BookMyShow/src/main/java/org/BookMyShow/Service/BookingService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BookMyShow/src/main/java/org/BookMyShow/Service/TheatreService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BookMyShow/src/main/java/org/BookMyShow/enums/PaymentStatus.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BookMyShow/src/main/java/org/BookMyShow/enums/SeatStatus.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BookMyShow/src/main/java/org/BookMyShow/enums/SeatType.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ChessGame/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ChessGame/src/main/java/Entity/Cell.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ChessGame/src/main/java/Entity/Player.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ChessGame/src/main/java/Entity/Position.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ChessGame/src/main/java/Pieces/King.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ChessGame/src/main/java/Pieces/Pawn.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ChessGame/src/main/java/Pieces/Piece.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ChessGame/src/main/java/Pieces/Rook.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ChessGame/src/main/java/enums/Color.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ChessGame/src/main/java/enums/GameStatus.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ChessGame/src/main/java/enums/PieceType.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ChessGame/src/main/java/org/ChessGame/Game.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/CompositeDesignPattern/Expression.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/CompositeDesignPattern/FileSystem.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/CompositeDesignPattern/FileSystemDemo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/CricBuzz/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/DecoratorDesignPattern/Item1.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/DecoratorDesignPattern/Item3.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/DecoratorDesignPattern/Product.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/DecoratorDesignPattern/ShoppingCart.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Elevator/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Elevator/src/main/java/Dispatcher/ExternalDispatcher.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Elevator/src/main/java/Dispatcher/InternalDispatcher.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Elevator/src/main/java/ElevatorManager/ElevatorController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Elevator/src/main/java/ElevatorSelectionStrategy/ElevatorSelectionStrategy.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Elevator/src/main/java/ElevatorSelectionStrategy/LeastBusyStrategy.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Elevator/src/main/java/ElevatorSelectionStrategy/NearestElevatorStrategy.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Elevator/src/main/java/Entity/Door.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Elevator/src/main/java/Entity/ElevatorCar.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Elevator/src/main/java/Entity/ExternalButton.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Elevator/src/main/java/Entity/InternalButton.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Elevator/src/main/java/Scheduler/ElevatorScheduler.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Elevator/src/main/java/enums/DoorState.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Elevator/src/main/java/enums/ElevatorDirection.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Elevator/src/main/java/org/example/Building.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Elevator/src/main/java/org/example/Demo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Elevator/src/main/java/org/example/Floor.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HashMapImplementation/HashMapImplementation.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/InventoryManagementSystem/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/InventoryManagementSystem/src/main/java/Order/User.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/InventoryManagementSystem/src/main/java/WarehouseStrategy/WarehouseSelectionStrategy.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PaymentGateway/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PaymentGateway/src/main/java/entity/TransactionStatus.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/SnakeAndLadders/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/SnakeAndLadders/src/main/java/org/example/game/Entity/Board.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/SnakeAndLadders/src/main/java/org/example/game/Entity/Cell.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/SnakeAndLadders/src/main/java/org/example/game/Entity/Dice.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/SnakeAndLadders/src/main/java/org/example/game/Entity/Game.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/SnakeAndLadders/src/main/java/org/example/game/Entity/Jump.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/SnakeAndLadders/src/main/java/org/example/game/Entity/JumpType.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/SnakeAndLadders/src/main/java/org/example/game/Entity/Player.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Splitwise/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TicTacToe/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TicTacToe/src/main/java/org/example/tictactoe/Entity/Board.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TicTacToe/src/main/java/org/example/tictactoe/Entity/Player.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TicTacToe/src/main/java/org/example/tictactoe/Game/TicToeGame.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TicTacToe/src/main/java/org/example/tictactoe/PlayGame.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TicTacToe/src/main/java/org/example/tictactoe/PlayingPiece/Pair.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TicTacToe/src/main/java/org/example/tictactoe/PlayingPiece/PlayingPiece.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TicTacToe/src/main/java/org/example/tictactoe/PlayingPiece/PlayingPieceX.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TicTacToe/src/main/java/org/example/tictactoe/PlayingPiece/PlayingPieceY.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TicTacToe/src/main/java/org/example/tictactoe/enums/GameStatus.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TicTacToe/src/main/java/org/example/tictactoe/enums/PieceType.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/VehicleRentalSystem/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/VehicleRentalSystem/src/main/java/Bill/Bill.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/VehicleRentalSystem/src/main/java/Bill/BillingManager.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/VehicleRentalSystem/src/main/java/Bill/BillingStrategy.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/VehicleRentalSystem/src/main/java/Bill/DailyBillingStrategy.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/VehicleRentalSystem/src/main/java/Bill/HourlyBillingStrategy.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/VehicleRentalSystem/src/main/java/Entity/Reservation.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/VehicleRentalSystem/src/main/java/Entity/User.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/VehicleRentalSystem/src/main/java/Entity/Vehicle.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/VehicleRentalSystem/src/main/java/Manager/DateInterval.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/VehicleRentalSystem/src/main/java/Manager/ReservationManager.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/VehicleRentalSystem/src/main/java/Manager/VehicleManager.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/VehicleRentalSystem/src/main/java/Payment/Payment.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/VehicleRentalSystem/src/main/java/Payment/PaymentManager.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/VehicleRentalSystem/src/main/java/Payment/PaymentMode.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/VehicleRentalSystem/src/main/java/Payment/PaymentStrategy.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/VehicleRentalSystem/src/main/java/Payment/UpiPaymentStrategy.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/VehicleRentalSystem/src/main/java/Repository/ReservationRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/VehicleRentalSystem/src/main/java/enums/ReservationStatus.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/VehicleRentalSystem/src/main/java/enums/ReservationType.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/VehicleRentalSystem/src/main/java/enums/VehicleStatus.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/VehicleRentalSystem/src/main/java/enums/VehicleType.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/VehicleRentalSystem/src/main/java/org/example/Client.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/VehicleRentalSystem/src/main/java/org/example/Store.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/VehicleRentalSystem/src/main/java/org/example/VehicleRentalSystem.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/VendingMachine/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/VendingMachine/src/main/java/Entity/Coin.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/VendingMachine/src/main/java/Entity/Item.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/VendingMachine/src/main/java/Entity/User.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/VendingMachine/src/main/java/InventoryState/DispenseState.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/VendingMachine/src/main/java/InventoryState/HasMoneyState.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/VendingMachine/src/main/java/InventoryState/IdleState.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/VendingMachine/src/main/java/InventoryState/SelectionState.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/VendingMachine/src/main/java/InventoryState/State.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/VendingMachine/src/main/java/org/VendingMachine/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/VendingMachine/src/main/java/org/VendingMachine/VendingMachine.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Interface" />
+        <option value="package-info" />
+        <option value="Enum" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <branch-grouping />
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="MarkdownSettingsMigration">
+    <option name="stateVersion" value="1" />
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="importingSettings">
+      <MavenImportingSettings>
+        <option name="workspaceImportEnabled" value="true" />
+      </MavenImportingSettings>
+    </option>
+  </component>
+  <component name="ProjectId" id="37qZExOGJczPEa9naU62aJGFccN" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;jdk.selected.JAVA_MODULE&quot;: &quot;11&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/DesignQuestions&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Problems&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;editor.preferences.gutterIcons&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CreateClassDialog.RecentsKey">
+      <recent name="InventoryState" />
+      <recent name="org.example.game.Entity" />
+    </key>
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="D:\DesignQuestions\Elevator\src\main\java\org\example" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="D:\DesignQuestions\InventoryManagementSystem\src\main\java\Entity" />
+      <recent name="D:\DesignQuestions\CricBuzz\src\main\java\Entity" />
+    </key>
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="org.example.tictactoe.PlayingPiece" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Application.MeetingRoomScheduler.Demo">
+    <configuration name="ClientDemo" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="ObjectPoolDesignPattern.ClientDemo" />
+      <module name="DesignQuestions" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="ObjectPoolDesignPattern.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Demo" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="DecoratorDesignPattern.Demo" />
+      <module name="DesignQuestions" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="DecoratorDesignPattern.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="org.PaymentGateway.Main" />
+      <module name="PaymentGateway" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.PaymentGateway.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="MeetingRoomScheduler.Demo" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="MeetingRoomScheduler.Demo" />
+      <module name="DesignQuestions" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="MeetingRoomScheduler.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="org.Inventory.Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="org.Inventory.Main" />
+      <module name="InventoryManagementSystem" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.Inventory.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.MeetingRoomScheduler.Demo" />
+        <item itemvalue="Application.ClientDemo" />
+        <item itemvalue="Application.Main" />
+        <item itemvalue="Application.Demo" />
+        <item itemvalue="Application.org.Inventory.Main" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="c6071c0b-95f8-45dd-86de-bfabf605f740" name="Changes" comment="" />
+      <created>1767632456226</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1767632456226</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State>
+              <option name="FILTERS">
+                <map>
+                  <entry key="branch">
+                    <value>
+                      <list>
+                        <option value="master" />
+                      </list>
+                    </value>
+                  </entry>
+                </map>
+              </option>
+            </State>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/Elevator/src/main/java/Entity/ElevatorCar.java</url>
+          <line>25</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/VehicleRentalSystem/src/main/java/org/example/Client.java</url>
+          <line>75</line>
+          <option name="timeStamp" value="9" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/VehicleRentalSystem/src/main/java/org/example/Store.java</url>
+          <line>63</line>
+          <option name="timeStamp" value="10" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/VehicleRentalSystem/src/main/java/org/example/Client.java</url>
+          <line>57</line>
+          <option name="timeStamp" value="12" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/VehicleRentalSystem/src/main/java/org/example/Client.java</url>
+          <line>69</line>
+          <option name="timeStamp" value="13" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/VehicleRentalSystem/src/main/java/Manager/ReservationManager.java</url>
+          <line>57</line>
+          <option name="timeStamp" value="14" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/VehicleRentalSystem/src/main/java/org/example/Store.java</url>
+          <line>55</line>
+          <option name="timeStamp" value="15" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/SnakeAndLadders/src/main/java/org/example/game/Entity/Game.java</url>
+          <line>23</line>
+          <option name="timeStamp" value="16" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/SnakeAndLadders/src/main/java/org/example/game/Entity/Game.java</url>
+          <line>31</line>
+          <option name="timeStamp" value="17" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/SnakeAndLadders/src/main/java/org/example/game/Entity/Game.java</url>
+          <line>41</line>
+          <option name="timeStamp" value="18" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/SnakeAndLadders/src/main/java/org/example/game/Entity/Game.java</url>
+          <line>55</line>
+          <option name="timeStamp" value="19" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/SnakeAndLadders/src/main/java/org/example/game/Entity/Game.java</url>
+          <line>52</line>
+          <option name="timeStamp" value="20" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/VendingMachine/src/main/java/InventoryState/SelectionState.java</url>
+          <line>53</line>
+          <option name="timeStamp" value="21" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/VendingMachine/src/main/java/InventoryState/SelectionState.java</url>
+          <line>40</line>
+          <option name="timeStamp" value="22" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/VendingMachine/src/main/java/org/VendingMachine/VendingMachine.java</url>
+          <line>77</line>
+          <option name="timeStamp" value="23" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/VendingMachine/src/main/java/org/VendingMachine/VendingMachine.java</url>
+          <line>84</line>
+          <option name="timeStamp" value="24" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/VendingMachine/src/main/java/org/VendingMachine/VendingMachine.java</url>
+          <line>87</line>
+          <option name="timeStamp" value="25" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/VendingMachine/src/main/java/org/VendingMachine/VendingMachine.java</url>
+          <line>78</line>
+          <option name="timeStamp" value="26" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/CricBuzz/src/main/java/Team/Player.java</url>
+          <line>2</line>
+          <option name="timeStamp" value="27" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/InventoryManagementSystem/src/main/java/org/Inventory/Main.java</url>
+          <line>31</line>
+          <option name="timeStamp" value="28" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/InventoryManagementSystem/src/main/java/org/Inventory/Main.java</url>
+          <line>36</line>
+          <option name="timeStamp" value="29" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/InventoryManagementSystem/src/main/java/org/Inventory/Main.java</url>
+          <line>59</line>
+          <option name="timeStamp" value="30" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/InventoryManagementSystem/src/main/java/org/Inventory/Main.java</url>
+          <line>62</line>
+          <option name="timeStamp" value="31" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/InventoryManagementSystem/src/main/java/org/Inventory/Main.java</url>
+          <line>65</line>
+          <option name="timeStamp" value="32" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/InventoryManagementSystem/src/main/java/org/Inventory/Main.java</url>
+          <line>70</line>
+          <option name="timeStamp" value="33" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/InventoryManagementSystem/src/main/java/Order/OrderController.java</url>
+          <line>36</line>
+          <option name="timeStamp" value="34" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/InventoryManagementSystem/src/main/java/Order/OrderController.java</url>
+          <line>42</line>
+          <option name="timeStamp" value="35" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/InventoryManagementSystem/src/main/java/Order/Order.java</url>
+          <line>33</line>
+          <option name="timeStamp" value="36" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/InventoryManagementSystem/src/main/java/Order/Order.java</url>
+          <line>36</line>
+          <option name="timeStamp" value="37" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/InventoryManagementSystem/src/main/java/Entity/Warehouse.java</url>
+          <line>20</line>
+          <option name="timeStamp" value="38" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/InventoryManagementSystem/src/main/java/Entity/Inventory.java</url>
+          <line>36</line>
+          <option name="timeStamp" value="39" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/InventoryManagementSystem/src/main/java/Entity/Inventory.java</url>
+          <line>38</line>
+          <option name="timeStamp" value="40" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/InventoryManagementSystem/src/main/java/Entity/Inventory.java</url>
+          <line>22</line>
+          <option name="timeStamp" value="41" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/InventoryManagementSystem/src/main/java/Entity/Inventory.java</url>
+          <line>27</line>
+          <option name="timeStamp" value="42" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/InventoryManagementSystem/src/main/java/Entity/ItemBacklog.java</url>
+          <line>34</line>
+          <option name="timeStamp" value="43" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/InventoryManagementSystem/src/main/java/Entity/ItemBacklog.java</url>
+          <line>35</line>
+          <option name="timeStamp" value="44" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/InventoryManagementSystem/src/main/java/Entity/ItemBacklog.java</url>
+          <line>36</line>
+          <option name="timeStamp" value="45" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/InventoryManagementSystem/src/main/java/Order/Invoice.java</url>
+          <line>27</line>
+          <option name="timeStamp" value="46" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/PaymentGateway/src/main/java/org/PaymentGateway/Main.java</url>
+          <line>37</line>
+          <option name="timeStamp" value="47" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/PaymentGateway/src/main/java/org/PaymentGateway/Main.java</url>
+          <line>32</line>
+          <option name="timeStamp" value="48" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/PaymentGateway/src/main/java/org/PaymentGateway/Main.java</url>
+          <line>35</line>
+          <option name="timeStamp" value="49" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/PaymentGateway/src/main/java/Service/BankService.java</url>
+          <line>25</line>
+          <option name="timeStamp" value="50" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/PaymentGateway/src/main/java/Service/BankService.java</url>
+          <line>20</line>
+          <option name="timeStamp" value="51" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/PaymentGateway/src/main/java/Service/BankService.java</url>
+          <line>21</line>
+          <option name="timeStamp" value="52" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/PaymentGateway/src/main/java/Service/BankService.java</url>
+          <line>36</line>
+          <option name="timeStamp" value="53" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/PaymentGateway/src/main/java/Service/BankService.java</url>
+          <line>39</line>
+          <option name="timeStamp" value="54" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/PaymentGateway/src/main/java/Service/BankService.java</url>
+          <line>40</line>
+          <option name="timeStamp" value="55" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/PaymentGateway/src/main/java/org/PaymentGateway/Main.java</url>
+          <line>67</line>
+          <option name="timeStamp" value="56" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/PaymentGateway/src/main/java/org/PaymentGateway/Main.java</url>
+          <line>77</line>
+          <option name="timeStamp" value="57" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/PaymentGateway/src/main/java/org/PaymentGateway/Main.java</url>
+          <line>86</line>
+          <option name="timeStamp" value="58" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/PaymentGateway/src/main/java/Controller/TransactionController.java</url>
+          <line>21</line>
+          <option name="timeStamp" value="59" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/PaymentGateway/src/main/java/Service/TransactionService.java</url>
+          <line>26</line>
+          <option name="timeStamp" value="60" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/PaymentGateway/src/main/java/Service/TransactionService.java</url>
+          <line>34</line>
+          <option name="timeStamp" value="61" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/PaymentGateway/src/main/java/Service/TransactionService.java</url>
+          <line>36</line>
+          <option name="timeStamp" value="62" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/PaymentGateway/src/main/java/Service/TransactionService.java</url>
+          <line>52</line>
+          <option name="timeStamp" value="63" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/PaymentGateway/src/main/java/Service/TransactionService.java</url>
+          <line>54</line>
+          <option name="timeStamp" value="64" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/PaymentGateway/src/main/java/Service/TransactionService.java</url>
+          <line>62</line>
+          <option name="timeStamp" value="65" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/PaymentGateway/src/main/java/Service/TransactionService.java</url>
+          <line>66</line>
+          <option name="timeStamp" value="66" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/ObjectPoolDesignPattern/DBConnectionPoolManager.java</url>
+          <line>33</line>
+          <option name="timeStamp" value="67" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>
